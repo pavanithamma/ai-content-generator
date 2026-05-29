@@ -33,7 +33,7 @@ function App() {
     setLoading(true);
     setOutput('');
     try {
-      const response = await axios.post('http://localhost:5000/generate', {
+      const response = await axios.post('https://ai-content-generator-backend-6q4k.onrender.com/generate', {
         contentType, topic, tone, length
       });
       const newContent = response.data.content;
